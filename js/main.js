@@ -109,6 +109,23 @@
 	};
 	carousel();
 
+	$('.clients-slider').owlCarousel({
+		loop: true,
+		autoplay: true,
+		autoplayTimeout: 2500,
+		autoplayHoverPause: true,
+		smartSpeed: 700,
+		margin: 20,
+		nav: false,
+		dots: true,
+		responsive: {
+			0: { items: 1 },
+			576: { items: 2 },
+			768: { items: 3 },
+			992: { items: 4 }
+		}
+	});
+
 	$('nav .dropdown').hover(function(){
 		var $this = $(this);
 		// 	 timer;

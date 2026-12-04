@@ -9682,3 +9682,45 @@ textarea.form-control {
   100% {
     stroke-dasharray: 89, 200;
     stroke-dashoffset: -136px; } }
+
+.client-section {
+  padding-top: 3em;
+  padding-bottom: 5em;
+}
+
+.clients-slider {
+  padding: 0 0 2.5em;
+}
+
+.client-logo-slide {
+  padding: 8px;
+}
+
+.client-logo-card {
+  min-height: 132px;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  text-align: center;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.client-logo-card:hover {
+  border-color: #ffbd39;
+  transform: translateY(-4px);
+}
+
+.client-logo-image {
+  width: 65px;
+  height: auto;
+  object-fit: contain;
+}
+
+.clients-slider .owl-dots {
+  margin-top: 12px;
+}
